@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+/* Tokens */
+:root {
+  --brand-50: #f2f8ff;
+  --brand-100: #e6f1ff;
+  --brand-200: #cfe4ff;
+  --brand-300: #a6ccff;
+  --brand-400: #78b1ff;
+  --brand-500: #4a95ff;
+  --brand-600: #2b77e6;
+  --brand-700: #1f5db8;
+  --brand-800: #17488f;
+  --brand-900: #123a73;
+  --shadow-card: 0 6px 24px rgba(0, 0, 0, 0.06);
+  --radius-xl2: 1rem;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+}
+
+@import "tailwindcss";
+
+/* Tokens */
+:root {
+  --brand-50: #f2f8ff;
+  --brand-100: #e6f1ff;
+  --brand-200: #cfe4ff;
+  --brand-300: #a6ccff;
+  --brand-400: #78b1ff;
+  --brand-500: #4a95ff;
+  --brand-600: #2b77e6;
+  --brand-700: #1f5db8;
+  --brand-800: #17488f;
+  --brand-900: #123a73;
+  --shadow-card: 0 6px 24px rgba(0, 0, 0, 0.06);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-2xl;
+    box-shadow: var(--shadow-card);
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center rounded-xl font-medium transition;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-xl font-medium transition text-white;
+    background: var(--brand-500);
+  }
+  .btn-primary:hover {
+    background: var(--brand-600);
+  }
+  .btn-primary:active {
+    transform: scale(0.98);
+  }
+
+  .pill {
+    @apply inline-flex items-center rounded-full text-xs px-2 py-0.5 font-semibold;
+  }
+  .pill-brand {
+    background: var(--brand-100);
+    color: var(--brand-700);
+  }
+
+  .drop-active {
+    border-color: var(--brand-300) !important;
+    background: var(--brand-50) !important;
+  }
+}
